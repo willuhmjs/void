@@ -9,11 +9,11 @@ importers:
   .:
     dependencies:
       '@auth/prisma-adapter':
-        specifier: ^2.9.0
-        version: 2.9.0(@prisma/client@6.6.0(prisma@6.6.0(supports-color@7.2.0)(typescript@5.8.3))(typescript@5.8.3))
+        specifier: ^2.11.3
+        version: 2.11.3(@prisma/client@6.6.0(prisma@6.6.0(supports-color@7.2.0)(typescript@5.8.3))(typescript@5.8.3))
       '@auth/sveltekit':
-        specifier: ^1.9.0
-        version: 1.9.0(@sveltejs/kit@2.20.7(@sveltejs/vite-plugin-svelte@5.0.3(supports-color@7.2.0)(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)
+        specifier: ^1.11.3
+        version: 1.11.3(@sveltejs/kit@2.20.7(@sveltejs/vite-plugin-svelte@5.0.3(supports-color@7.2.0)(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)
       '@prisma/client':
         specifier: 6.6.0
         version: 6.6.0(prisma@6.6.0(supports-color@7.2.0)(typescript@5.8.3))(typescript@5.8.3)
@@ -100,12 +100,12 @@ packages:
   '@asamuzakjp/css-color@3.1.2':
     resolution: {integrity: sha512-nwgc7jPn3LpZ4JWsoHtuwBsad1qSSLDDX634DdG0PBJofIuIEtSWk4KkRmuXyu178tjuHAbwiMNNzwqIyLYxZw==}
 
-  '@auth/core@0.39.0':
-    resolution: {integrity: sha512-jusviw/sUSfAh6S/wjY5tRmJOq0Itd3ImF+c/b4HB9DfmfChtcfVJTNJeqCeExeCG8oh4PBKRsMQJsn2W6NhFQ==}
+  '@auth/core@0.41.3':
+    resolution: {integrity: sha512-sJ3JMHHkXMD3aOjopv7mOBTO1Ocw4b0fAEXJBz6k7YHLpYQI6C40jCUPc5fNvUKxXRXNE1/sRISA15UrwWJBTw==}
     peerDependencies:
       '@simplewebauthn/browser': ^9.0.1
       '@simplewebauthn/server': ^9.0.2
-      nodemailer: ^6.8.0
+      nodemailer: ^7.0.7 || ^8.0.5
     peerDependenciesMeta:
       '@simplewebauthn/browser':
         optional: true
@@ -114,18 +114,18 @@ packages:
       nodemailer:
         optional: true
 
-  '@auth/prisma-adapter@2.9.0':
-    resolution: {integrity: sha512-Vo/o3YJOa6x2gklQ+XE/JfUf8+CVSDci/nvlOc6psiIiUGigqnQpap2DAxD8brNNYGYKOJ4OAiSt6kQyk3WP3g==}
+  '@auth/prisma-adapter@2.11.3':
+    resolution: {integrity: sha512-jZbpVAO6PTc9zNtdTWc0RLWG8qap4iMc54/3oWaWbuKdj92wHxzPrs3HivWB2mB9975GPW0l3YM/wFUWiUlTlg==}
     peerDependencies:
       '@prisma/client': '>=2.26.0 || >=3 || >=4 || >=5 || >=6'
 
-  '@auth/sveltekit@1.9.0':
-    resolution: {integrity: sha512-eC0SFIw5p8MV3E3kBFSFO+K+10zDTi+QEvT8w57wczoIxHpZDoK4BCGPu0aNL8hT5wYiMlB+1uP+mfc8GjTpOg==}
+  '@auth/sveltekit@1.11.3':
+    resolution: {integrity: sha512-nfI/CFHD9hpJG4W+u+xtMrw9XSrA1k6kbgbGc9PvbiEf67oPMuzLAvLDj6/3yd98kFz+51Rq04JLBckKp8T5Kg==}
     peerDependencies:
       '@simplewebauthn/browser': ^9.0.1
       '@simplewebauthn/server': ^9.0.3
       '@sveltejs/kit': ^1.0.0 || ^2.0.0
-      nodemailer: ^6.6.5
+      nodemailer: ^7.0.7 || ^8.0.5
       svelte: ^3.54.0 || ^4.0.0 || ^5.0.0-0
     peerDependenciesMeta:
       '@simplewebauthn/browser':
@@ -1799,7 +1799,7 @@ snapshots:
       '@csstools/css-tokenizer': 3.0.3
       lru-cache: 10.4.3
 
-  '@auth/core@0.39.0':
+  '@auth/core@0.41.3':
     dependencies:
       '@panva/hkdf': 1.2.1
       jose: 6.0.10
@@ -1807,18 +1807,18 @@ snapshots:
       preact: 10.24.3
       preact-render-to-string: 6.5.11(preact@10.24.3)
 
-  '@auth/prisma-adapter@2.9.0(@prisma/client@6.6.0(prisma@6.6.0(supports-color@7.2.0)(typescript@5.8.3))(typescript@5.8.3))':
+  '@auth/prisma-adapter@2.11.3(@prisma/client@6.6.0(prisma@6.6.0(supports-color@7.2.0)(typescript@5.8.3))(typescript@5.8.3))':
     dependencies:
-      '@auth/core': 0.39.0
+      '@auth/core': 0.41.3
       '@prisma/client': 6.6.0(prisma@6.6.0(supports-color@7.2.0)(typescript@5.8.3))(typescript@5.8.3)
     transitivePeerDependencies:
       - '@simplewebauthn/browser'
       - '@simplewebauthn/server'
       - nodemailer
 
-  '@auth/sveltekit@1.9.0(@sveltejs/kit@2.20.7(@sveltejs/vite-plugin-svelte@5.0.3(supports-color@7.2.0)(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)':
+  '@auth/sveltekit@1.11.3(@sveltejs/kit@2.20.7(@sveltejs/vite-plugin-svelte@5.0.3(supports-color@7.2.0)(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)':
     dependencies:
-      '@auth/core': 0.39.0
+      '@auth/core': 0.41.3
       '@sveltejs/kit': 2.20.7(@sveltejs/vite-plugin-svelte@5.0.3(supports-color@7.2.0)(svelte@5.28.1)(vite@6.3.2))(svelte@5.28.1)(vite@6.3.2)
       set-cookie-parser: 2.7.1
       svelte: 5.28.1
